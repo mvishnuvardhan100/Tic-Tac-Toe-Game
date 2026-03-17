@@ -1,0 +1,24 @@
+.containerOfEverything {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: 100px 100px 100px; /* 3 columns */
+  grid-template-rows: 100px 100px 100px;    /* 3 rows */
+  gap: 10px;
+  margin-bottom: 50px;
+}
+
+.resetButton {
+  background-color: rgb(225, 12, 215);
+  border: none;
+  border-radius: 15px;
+  font-size: large;
+  width: 200px;
+  height: 50px;
+}

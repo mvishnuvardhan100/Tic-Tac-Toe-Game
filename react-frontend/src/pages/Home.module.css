@@ -1,0 +1,38 @@
+.containerOfEverything {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.card {
+  min-height: 500px;
+  width: 800px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.message {
+  font-size: 32px;
+  font-weight: bolder;
+  margin-top: 10px;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+.buttonName {
+  display: flex;
+  justify-content: center;
+}
+
+.Button {
+  background-color: rgb(225, 12, 215);
+  border: none;
+  height: 50px;
+  width: 50%;
+  border-radius: 15px;
+  font-size: large;
+}
